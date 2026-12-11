@@ -1,4 +1,4 @@
-/* Fl1pp3r69 landing - ARGUS VEIL v4.0.0
+/* Fl1pp3r69 landing - ARGUS VEIL v4.0.1
    Palette from docs/DESIGN.md - ASCII only */
 
 :root {
@@ -9,7 +9,7 @@
   --phosphor-dim: rgba(57, 255, 20, 0.14);
   --amber: #ffb000;
   --amber-dim: rgba(255, 176, 0, 0.14);
-  --ghost: #8b8b8b;
+  --ghost: #a3a3a3;
   --ledger: #1a1a22;
   --ink: #e8e6e3;
   --ink-soft: rgba(232, 230, 227, 0.78);
@@ -34,6 +34,13 @@ html {
   color-scheme: dark;
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 48px);
+}
+
+@media (max-width: 899px) {
+  html {
+    /* Sticky header wraps to two rows on small screens. */
+    scroll-padding-top: 10.5rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

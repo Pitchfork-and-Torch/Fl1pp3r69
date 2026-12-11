@@ -11,7 +11,7 @@
 #include <string.h>
 
 #define F69_OPS_ROOT EXT_PATH("flipper69/operations")
-#define F69_VER      "4.0.0"
+#define F69_VER      "4.0.1"
 #define F69_MAX_OPS  24
 
 typedef struct {

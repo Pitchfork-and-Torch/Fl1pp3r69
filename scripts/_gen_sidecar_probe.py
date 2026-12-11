@@ -20,7 +20,7 @@ TEMPLATE = r'''/**
 #include <string.h>
 
 #define F69_OPS_ROOT EXT_PATH("flipper69/operations")
-#define F69_VER      "4.0.0"
+#define F69_VER      "4.0.1"
 
 typedef struct {
     Gui* gui;
@@ -260,8 +260,9 @@ def patch_existing():
     # NFC
     p = ROOT / "fap/probe_nfc/probe_nfc.c"
     t = p.read_text(encoding="utf-8")
-    t = t.replace('#define F69_VER       "3.0.0"', '#define F69_VER       "4.0.0"')
-    t = t.replace('#define F69_VER       "2.0.0"', '#define F69_VER       "4.0.0"')
+    t = t.replace('#define F69_VER       "4.0.0"', '#define F69_VER       "4.0.1"')
+    t = t.replace('#define F69_VER       "3.0.0"', '#define F69_VER       "4.0.1"')
+    t = t.replace('#define F69_VER       "2.0.0"', '#define F69_VER       "4.0.1"')
     start = t.find("static bool probe_latest_op_captures")
     end = t.find("static bool probe_find_latest_nfc", start)
     if start > 0 and end > start:
@@ -329,7 +330,8 @@ def patch_existing():
     # SubGHz
     p = ROOT / "fap/probe_subghz/probe_subghz.c"
     t = p.read_text(encoding="utf-8")
-    t = t.replace('#define F69_VER      "3.0.0"', '#define F69_VER      "4.0.0"')
+    t = t.replace('#define F69_VER      "4.0.0"', '#define F69_VER      "4.0.1"')
+    t = t.replace('#define F69_VER      "3.0.0"', '#define F69_VER      "4.0.1"')
     start = t.find("static bool damp_latest_op")
     end = t.find("static bool damp_write_sidecar", start)
     if start > 0 and end > start:
@@ -394,8 +396,8 @@ def patch_existing():
     print("patched subghz")
 
     for rel, old, new in [
-        ("fap/probe_ir/probe_ir.c", "3.0.0", "4.0.0"),
-        ("fap/manifest_viewer/manifest_viewer.c", "3.0.0", "4.0.0"),
+        ("fap/probe_ir/probe_ir.c", "3.0.0", "4.0.1"),
+        ("fap/manifest_viewer/manifest_viewer.c", "3.0.0", "4.0.1"),
     ]:
         p = ROOT / rel
         t = p.read_text(encoding="utf-8")

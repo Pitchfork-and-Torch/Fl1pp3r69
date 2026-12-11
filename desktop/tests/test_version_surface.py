@@ -16,7 +16,7 @@ REPO = Path(__file__).resolve().parents[2]
 
 
 def test_product_version_is_argus_veil():
-    assert __version__ == "4.0.0"
+    assert __version__ == "4.0.1"
     assert __release__ == "ARGUS VEIL"
 
 
@@ -50,4 +50,4 @@ def test_new_template_ops_are_v4(tmp_path: Path):
     )
     op = json.loads((path / "OPERATION.json").read_text(encoding="utf-8"))
     assert op["schemaVersion"] == 4
-    assert op["device"]["version"] == "4.0.0"
+    assert op["device"]["version"] == __version__

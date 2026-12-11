@@ -13,7 +13,7 @@ Fl1pp3r69 applies **manifest-first field ops** to physical-layer security resear
 | ACTIVE_OP | `/ext/flipper69/ACTIVE_OP.json` |
 | CHECKPOINT | Per-op recovery |
 | CLAIM | Stock-app files → op artifacts + meta |
-| Version | F69_VER=**4.0.0** / **ARGUS VEIL** |
+| Version | F69_VER=**4.0.1** / **ARGUS VEIL** |
 | Phases | INTAKE → OP_PREP → PROBE → CAPTURE → VERIFY → EXFIL → CLOSE |
 
 ## Guardrails

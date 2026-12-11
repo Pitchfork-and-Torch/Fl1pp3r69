@@ -2,6 +2,17 @@
 
 Manifest-driven Flipper Zero field ops - Momentum base, CASEFILE discipline, SHA-256 chain from pocket to desktop.
 
+## 4.0.1 - 2026-12-10
+
+Patch release of ARGUS VEIL. No new FAP capability.
+
+- New template ops and desktop seals stamp the toolkit version instead of a hardcoded 4.0.0
+- USB health check looks for all 10 FAPs, matching the install notes
+- Firmware overlay serial and OPSEC stamps match the suite version
+- Landing copy, share card, and current docs name 4.0.1
+- Launch infographic captions name 10 FAPs and this version
+- Small-screen anchor offset and body text contrast on the landing page
+
 ## 4.0.0 - ARGUS VEIL (2026-08-01)
 
 Tagged release. Current product version on device FAPs, desktop toolkit, landing, and `llms.txt`.
@@ -11,9 +22,9 @@ Tagged release. Current product version on device FAPs, desktop toolkit, landing
 - Schema v4 manifests, desktop seal + audit + dashboard
 - Authorized research on owned or explicitly permitted hardware only
 
-## Unreleased surface polish (repo / landing)
+## 4.0.0 surface notes
 
-Honesty and AEO only - **product version remains 4.0.0**. No new FAP capability.
+Honesty and answer-engine copy that shipped on 4.0.0. No new FAP capability.
 
 - SECURITY, CHANGELOG, desktop identity, and contributor probe guide name **4.0.0 ARGUS VEIL** (no leftover "current = 3.x / VEIL LEDGER")
 - Landing authorized-use disclaimer is visible above the fold

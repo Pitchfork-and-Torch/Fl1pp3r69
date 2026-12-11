@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "flipper69"
-version = "4.0.0"
+version = "4.0.1"
 description = "Fl1pp3r69 ARGUS VEIL desktop toolkit  -  sync, audit, seal, report, dashboard"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -17,6 +17,12 @@ dependencies = []
 dev = ["pytest>=7.0"]
 pdf = ["reportlab>=4.0"]
 serial = ["pyserial>=3.5"]
+
+[project.urls]
+Homepage = "https://fl1pp3r69.jonbailey.xyz/"
+Repository = "https://github.com/Pitchfork-and-Torch/Fl1pp3r69"
+Issues = "https://github.com/Pitchfork-and-Torch/Fl1pp3r69/issues"
+Changelog = "https://github.com/Pitchfork-and-Torch/Fl1pp3r69/blob/main/CHANGELOG.md"
 
 [project.scripts]
 flipper69 = "flipper69.cli:main"

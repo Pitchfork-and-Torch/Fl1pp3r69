@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from flipper69 import __version__
 from flipper69.vault import ensure_vault, operations_dir
 
 # Built-in templates (also mirrored under examples/templates/)
@@ -176,7 +177,7 @@ def apply_template(
         "session": 1,
         "templateId": template_id,
         "openedAt": now,
-        "device": {"firmware": "flipper69", "version": "4.0.0", "codename": "FL1PP3R69"},
+        "device": {"firmware": "flipper69", "version": __version__, "codename": "FL1PP3R69"},
         "releaseCodename": "ARGUS VEIL",
         "artifactRoot": "artifacts",
         "gates": {"requireAuthForTx": True, "requireCaptureBeforeVerify": True},
@@ -204,7 +205,7 @@ def apply_template(
         "ts": now,
         "event": "TEMPLATE_APPLY",
         "source": "flipper69-desktop",
-        "ver": "4.0.0",
+        "ver": __version__,
         "data": {"templateId": template_id, "label": label},
     }
     (op_dir / "TIMELINE.jsonl").write_text(json.dumps(tl) + "\n", encoding="utf-8")

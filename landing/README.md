@@ -25,13 +25,13 @@ Worker name: `fl1pp3r69-site` / custom domain route on `fl1pp3r69.jonbailey.xyz`
 
 ## Version surface
 
-Bump cache-bust query (`?v=`) on CSS/JS/images when shipping visual changes. Use a **date stamp** (e.g. `20260917`) for CSS/JS so cache-bust does not impersonate a product release. Keep OG `share-card.jpg` + JSON-LD `softwareVersion` aligned with the tagged product (currently **4.0.0 ARGUS VEIL**). User-facing copy is ASCII only.
+Bump cache-bust query (`?v=`) on CSS/JS/images when shipping visual changes. Use a **date stamp** (e.g. `20260917`) for CSS/JS so cache-bust does not impersonate a product release. Keep OG `share-card.jpg` + JSON-LD `softwareVersion` aligned with the tagged product (currently **4.0.1 ARGUS VEIL**). User-facing copy is ASCII only.
 
 Fleet visits widget: `hits.jonbailey.xyz/c.js` with slug `fl1pp3r69`. CSP in `_headers` and `worker.js` must both allow that origin on script-src and connect-src. Do not remove the widget to "simplify" CSP.
 
-## Tests (cook)
+## Tests
 
-From repo root. Product version stays 4.0.0 until a tagged cut.
+From repo root. Product version in this tree is 4.0.1 ARGUS VEIL.
 
 ```powershell
 py -3 .\scripts\check_version_surface.py

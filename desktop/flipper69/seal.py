@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from flipper69 import __version__
 from flipper69.hashutil import sha256_file
 from flipper69.vault import load_json
 
@@ -105,7 +106,7 @@ def seal_op(op_dir: Path, *, merkle: bool = True, chunk_size: int = 64) -> dict[
         "generatedAt": _utc_now(),
         "opId": op_dir.name,
         "firmware": "flipper69",
-        "firmwareVersion": "4.0.0",
+        "firmwareVersion": __version__,
         "releaseCodename": "ARGUS VEIL",
         "classification": "UNCLASSIFIED//FRI",
         "verifyCount": 1,

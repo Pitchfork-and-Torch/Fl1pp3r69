@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fail if advertised product version or authorized-use copy drifts.
 
-Product version is 4.0.0 ARGUS VEIL. Historical v3 demo ops under examples/
+Product version is 4.0.1 ARGUS VEIL. Historical v3 demo ops under examples/
 are allowed to keep 3.0.0 stamps. Cache-bust ?v= on CSS/JS must be the
 product version or an 8-digit date (YYYYMMDD), not a fake product release.
 """
@@ -15,7 +15,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PRODUCT = "4.0.0"
+PRODUCT = "4.0.1"
 RELEASE = "ARGUS VEIL"
 HITS_HOST = "https://hits.jonbailey.xyz"
 CSP = (

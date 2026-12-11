@@ -3,7 +3,7 @@
 #include <furi.h>
 
 #define TAG "Flipper69Opsec"
-#define F69_VER "2.0.0"
+#define F69_VER "4.0.1"
 
 static Flipper69OpsecDefaults f69_opsec_runtime = {
     .bluetooth_enabled = true,

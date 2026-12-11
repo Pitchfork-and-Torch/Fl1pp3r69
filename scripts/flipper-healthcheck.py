@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""USB health check for Flipper Zero + Fl1pp3r69 v2 install."""
+"""USB health check for Flipper Zero + Fl1pp3r69 install."""
 import os
+import re
 import sys
 
 from pathlib import Path
@@ -11,12 +12,22 @@ sys.path.insert(0, str(ufbt_scripts))
 from flipper.storage import FlipperStorage
 from flipper.utils.cdc import resolve_port
 
-F69_VER = "2.0.0"
+ROOT = Path(__file__).resolve().parents[1]
+_header = (ROOT / "fap" / "libf69" / "f69_common.h").read_text(encoding="utf-8")
+_ver = re.search(r'#define F69_LIB_VER\s+"([^"]+)"', _header)
+F69_VER = _ver.group(1) if _ver else "4.0.1"
 PORT = os.environ.get("FLIPPER_PORT", "auto")
+# Paths match the v4 install notes: apps/ root, NFC probe under apps/NFC/.
 FAPS = [
     "/ext/apps/flipper69_casefile_ops.fap",
     "/ext/apps/NFC/flipper69_probe_nfc.fap",
     "/ext/apps/flipper69_probe_subghz.fap",
+    "/ext/apps/flipper69_probe_ir.fap",
+    "/ext/apps/flipper69_probe_rfid.fap",
+    "/ext/apps/flipper69_probe_ibutton.fap",
+    "/ext/apps/flipper69_probe_ble.fap",
+    "/ext/apps/flipper69_probe_gpio.fap",
+    "/ext/apps/flipper69_probe_badusb.fap",
     "/ext/apps/flipper69_manifest_viewer.fap",
 ]
 OPS_ROOT = "/ext/flipper69"
@@ -105,7 +116,7 @@ def main():
 
         print("\n=== VERDICT ===")
         if ok == len(FAPS) and load_ok:
-            print(f"Healthy v{F69_VER}: USB, SD, all 4 apps, CASEFILE Ops loads.")
+            print(f"Healthy v{F69_VER}: USB, SD, all 10 apps, CASEFILE Ops loads.")
         elif ok == len(FAPS):
             print("Apps on SD OK; load test inconclusive  -  open CASEFILE Ops manually.")
         else:

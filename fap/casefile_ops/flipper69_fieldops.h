@@ -3,7 +3,7 @@
 #include <stddef.h>
 #include <stdint.h>
 
-#define F69_VER "4.0.0"
+#define F69_VER "4.0.1"
 #define F69_CODENAME "FL1PP3R69"
 #define F69_RELEASE "ARGUS VEIL"
 #define F69_CLASSIFICATION "UNCLASSIFIED//FRI"

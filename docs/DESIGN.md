@@ -2,7 +2,7 @@
 
 **Codename:** FL1PP3R69 // **ARGUS VEIL**  
 **Classification:** UNCLASSIFIED // FIELD RESEARCH ONLY  
-**Version:** 4.0.0  
+**Version:** 4.0.1  
 **Date:** 2026-07-11  
 **Supersedes:** Design 3.0.0 VEIL LEDGER  
 **Full v4 vision:** [`VISION-v4.md`](VISION-v4.md) · **Audit:** [`AUDIT-v3.md`](AUDIT-v3.md)
