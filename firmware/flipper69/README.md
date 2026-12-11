@@ -1,4 +1,4 @@
-# Fl1pp3r69 Firmware Overlay (v2.0.0)
+# Fl1pp3r69 Firmware Overlay (v4.0.1)
 
 Momentum-based firmware distro overlay. Canonical FAP sources live in `../../fap/`.
 
@@ -16,7 +16,7 @@ Momentum-based firmware distro overlay. Canonical FAP sources live in `../../fap
 
 | Path | Purpose |
 |------|---------|
-| `MANIFEST.json` | Upstream pin, FAP registry, patch map (v2.0.0) |
+| `MANIFEST.json` | Upstream pin, FAP registry, patch map (v4.0.1) |
 | `patches/` | OPSEC defaults, serial stubs, autostart scaffold |
 | `theme/` | Obsidian/red theme pack (v2.0.0) |
 

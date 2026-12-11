@@ -66,7 +66,7 @@ def main() -> None:
     small = font(20, False)
 
     draw.text((56, 48), "UNCLASSIFIED // FRI", font=mono, fill=(139, 139, 139, 255))
-    draw.text((56, 88), "v4.0.0  /  ARGUS VEIL", font=mono, fill=(255, 176, 0, 255))
+    draw.text((56, 88), "v4.0.1  /  ARGUS VEIL", font=mono, fill=(255, 176, 0, 255))
     draw.text((56, 200), "FL1PP3R69", font=title, fill=(232, 230, 227, 255))
     draw.text((56, 290), "The dolphin grew teeth.", font=sub, fill=(196, 30, 30, 255))
     draw.text(

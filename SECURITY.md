@@ -9,7 +9,7 @@
 | 2.x | Legacy | Best-effort only |
 | < 2.0 |  -  | No |
 
-Product version on device FAPs, desktop toolkit, landing JSON-LD, and `llms.txt` is **4.0.0 ARGUS VEIL**. Do not advertise a later product version until it is tagged.
+Product version on device FAPs, desktop toolkit, landing JSON-LD, and `llms.txt` is **4.0.1 ARGUS VEIL**. Do not advertise a later product version until it is tagged.
 
 ## Authorized use
 

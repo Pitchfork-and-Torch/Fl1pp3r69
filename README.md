@@ -1,4 +1,4 @@
-﻿[![Fl1pp3r69](assets/fl1pp3r69-hero.png)](assets/fl1pp3r69-hero.png)
+[![Fl1pp3r69](assets/fl1pp3r69-hero.png)](assets/fl1pp3r69-hero.png)
 
 # Fl1pp3r69
 
@@ -8,11 +8,11 @@
 Manifest-driven Flipper Zero field ops  -  Momentum base, CASEFILE discipline, chain-of-custody from pocket to desktop.
 
 [![live](https://img.shields.io/badge/live-fl1pp3r69.jonbailey.xyz-c41e1e?style=for-the-badge)](https://fl1pp3r69.jonbailey.xyz/)
-![v4.0.0](https://img.shields.io/badge/version-4.0.0-c41e1e?style=for-the-badge)
+![v4.0.1](https://img.shields.io/badge/version-4.0.1-c41e1e?style=for-the-badge)
 ![ARGUS VEIL](https://img.shields.io/badge/codename-ARGUS%20VEIL-1a1a22?style=for-the-badge)
 ![UNCLASSIFIED // FRI](https://img.shields.io/badge/classification-UNCLASSIFIED%20%2F%2F%20FRI-0a0a0c?style=for-the-badge)
 
-`10 FAPs · v4.0.0` · `CLAIM harness` · `schema v4` · `desktop seal + dashboard`
+`10 FAPs · v4.0.1` · `CLAIM harness` · `schema v4` · `desktop seal + dashboard`
 
 **Authorized ops only.** Use on hardware and systems you own or have explicit permission to test. Field captures and metadata only  -  no exploit PoCs, no undocumented attack procedures.
 

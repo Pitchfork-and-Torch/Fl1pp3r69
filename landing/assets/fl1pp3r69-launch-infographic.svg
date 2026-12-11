@@ -171,7 +171,7 @@
       <g transform="translate(24,148)" clip-path="url(#clipInner)">
         <rect width="404" height="64" rx="6" fill="#0a0a0c" stroke="#222"/>
         <text x="14" y="22" font-family="Consolas,monospace" font-size="10" fill="#ffb000">
-          <tspan x="14" dy="0">API 87.1 / 4 FAPs / Momentum dev</tspan>
+          <tspan x="14" dy="0">API 87.x / 10 FAPs / Momentum dev</tspan>
           <tspan x="14" dy="16" fill="#555">no jamming / no TX bypass</tspan>
         </text>
       </g>
@@ -212,7 +212,7 @@
         <rect width="404" height="64" rx="6" fill="#1a0808" stroke="#3a1010"/>
         <text x="14" y="22" font-family="Consolas,monospace" font-size="10" fill="#c41e1e">
           <tspan x="14" dy="0">owned hardware / regional TX</tspan>
-          <tspan x="14" dy="16" fill="#666">MIT / v1.0.0-alpha / open source</tspan>
+          <tspan x="14" dy="16" fill="#666">MIT / v4.0.1 / open source</tspan>
         </text>
       </g>
     </g>

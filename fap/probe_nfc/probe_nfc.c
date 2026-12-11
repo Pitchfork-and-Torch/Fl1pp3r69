@@ -28,7 +28,7 @@
 
 #define F69_OPS_ROOT  EXT_PATH("flipper69/operations")
 #define F69_NFC_CACHE EXT_PATH("nfc")
-#define F69_VER       "4.0.0"
+#define F69_VER       "4.0.1"
 
 typedef enum {
     F69NfcMenu,

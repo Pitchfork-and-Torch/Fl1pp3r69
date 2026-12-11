@@ -11,7 +11,7 @@
 
 #define F69_LIB_ROOT     EXT_PATH("flipper69")
 #define F69_LIB_OPS      EXT_PATH("flipper69/operations")
-#define F69_LIB_VER      "4.0.0"
+#define F69_LIB_VER      "4.0.1"
 #define F69_LIB_RELEASE  "ARGUS VEIL"
 
 /** Resolve active op directory into op_path. Prefer ACTIVE_OP.json, else newest op-*. */

@@ -8,7 +8,7 @@
 #include <string.h>
 
 #define TAG "Flipper69Serial"
-#define F69_VER "2.0.0"
+#define F69_VER "4.0.1"
 
 void flipper69_serial_send_line(const char* json_line) {
     if(!json_line) return;
